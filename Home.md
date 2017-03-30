@@ -20,3 +20,5 @@ Welcome to the lame-llama wiki!
 * Travis - easy to set up?
 * 
 * As a whole this was a good assignment for getting familiar with different methods used in software engineering. It was worth the effort. The idea of scalability in the iterations was good, so that each group can maximize its subjective impact/effort quota.
+
+* --->> We consider this assignment to be NOT done <<--- (remove NOT when done with code review and last minute reflections)
