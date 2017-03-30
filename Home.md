@@ -13,3 +13,10 @@ Welcome to the lame-llama wiki!
 
 # Iteration 3 - v0.3:
 * In the previous iteration we claimed that the simplicity of the methods posed problems on testing. This iteration we claim that the contrary, that the complexity of method makes it hard to test. When methods grow more complex they become hard to test. For instance testing if two word rhymes is non-trivial.
+* Doing code review is good for spreading the knowledge concerning the implementation in the group
+
+# Iteration 4 - v0.4:
+* We have recieved a code review from another group, the results were very enlightning. It is very easy to fall into the trap of not being able to see the forest for the trees. The feedback we got from the code review was that we should extend our testing to provide more code coverage.
+* Travis - easy to set up?
+* 
+* As a whole this was a good assignment for getting familiar with different methods used in software engineering. It was worth the effort. The idea of scalability in the iterations was good, so that each group can maximize its subjective impact/effort quota.
