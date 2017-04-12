@@ -19,5 +19,3 @@ Welcome to the lame-llama wiki!
 * We have recieved a code review from another group, the results were very enlightning. It is very easy to fall into the trap of not being able to see the forest for the trees. The feedback we got from the code review was that we should extend our testing to provide more code coverage.
 * Travis was quite easy to set up for using with Python and PyBuilder. And it works fine, building each time someone pushes to the repo. However, since all dependencies are re-installed each time it takes a while for the server to download the entire corpus from nltk database.
 * As a whole this was a good assignment for getting familiar with different methods used in software engineering. It was worth the effort. The idea of scalability in the iterations was good, so that each group can maximize its subjective impact/effort quota.
-
---->> We consider this assignment to be NOT done <<--- (remove NOT when done with code review)
