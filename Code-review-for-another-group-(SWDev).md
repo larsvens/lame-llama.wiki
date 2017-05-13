@@ -1,3 +1,4 @@
+Code review for https://github.com/martenlager/SWDev
 
 1. I would say everything works pretty good. I have some problems with gradle on Ubuntu. For some reason I can only run the code after sourcing gradle which I have to do every time.
 
